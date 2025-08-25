@@ -17,8 +17,6 @@ public class OrderRewardMessage {
 
     private String orderNumber;
 
-  //  private String creditCardNumber;
-
     @JsonFormat(pattern = "yyyy-MM-dd'T'HH:mm:ssZ")
     private OffsetDateTime orderDateTime;
 
